@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:16:19.085Z",
+  "generatedAt": "2026-11-30T01:31:50.369Z",
   "matches": [
     {
       "id": "basketball-1605665",
@@ -382,8 +382,29 @@
       "home": "Golden State Warriors",
       "away": "LA Clippers",
       "allNotify": false,
-      "lineup": null,
-      "lineupsAvailable": false
+      "lineup": {
+        "home": {
+          "name": "Golden State Warriors",
+          "players": [
+            "Draymond Green",
+            "Yaxel Lendeborg",
+            "Charles Bassey",
+            "De'Anthony Melton",
+            "Brandin Podziemski"
+          ]
+        },
+        "away": {
+          "name": "LA Clippers",
+          "players": [
+            "Brandon Ingram",
+            "Derrick Jones Jr.",
+            "Rui Hachimura",
+            "Brook Lopez",
+            "Darius Garland"
+          ]
+        }
+      },
+      "lineupsAvailable": true
     },
     {
       "id": "basketball-1608303",

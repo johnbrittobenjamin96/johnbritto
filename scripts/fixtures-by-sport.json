@@ -563,8 +563,29 @@
       "home": "Golden State Warriors",
       "away": "LA Clippers",
       "allNotify": false,
-      "lineup": null,
-      "lineupsAvailable": false
+      "lineup": {
+        "home": {
+          "name": "Golden State Warriors",
+          "players": [
+            "Draymond Green",
+            "Yaxel Lendeborg",
+            "Charles Bassey",
+            "De'Anthony Melton",
+            "Brandin Podziemski"
+          ]
+        },
+        "away": {
+          "name": "LA Clippers",
+          "players": [
+            "Brandon Ingram",
+            "Derrick Jones Jr.",
+            "Rui Hachimura",
+            "Brook Lopez",
+            "Darius Garland"
+          ]
+        }
+      },
+      "lineupsAvailable": true
     },
     {
       "id": "basketball-1615911",
