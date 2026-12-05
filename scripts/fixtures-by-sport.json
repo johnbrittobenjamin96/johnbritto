@@ -249,8 +249,43 @@
       "home": "Frosinone",
       "away": "Inter",
       "allNotify": false,
-      "lineup": null,
-      "lineupsAvailable": false
+      "lineup": {
+        "home": {
+          "name": "Frosinone",
+          "formation": "4-2-3-1",
+          "players": [
+            "L. Palmisani",
+            "G. Bracaglia",
+            "I. Monterisi",
+            "G. Cittadini",
+            "A. Oyono",
+            "G. Calò",
+            "P. Masini",
+            "A. Zerbin",
+            "R. Schmid",
+            "F. Ghedjemis",
+            "T. Bobček"
+          ]
+        },
+        "away": {
+          "name": "Inter",
+          "formation": "3-5-2",
+          "players": [
+            "I. Provedel",
+            "Carlos Augusto",
+            "J. Stones",
+            "M. Akanji",
+            "F. Dimarco",
+            "P. Zieliński",
+            "P. Sučić",
+            "N. Barella",
+            "D. Spence",
+            "Lautaro Martínez",
+            "M. Thuram"
+          ]
+        }
+      },
+      "lineupsAvailable": true
     },
     {
       "id": "football-1319241408",
