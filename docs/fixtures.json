@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:51:25.090Z",
+  "generatedAt": "2026-12-06T13:03:39.532Z",
   "matches": [
     {
       "id": "basketball-1913907",
@@ -490,6 +490,30 @@
       "home": "AEK Athens FC",
       "away": "Galatasaray",
       "allNotify": true,
+      "lineup": null,
+      "lineupsAvailable": false
+    },
+    {
+      "id": "basketball-1976182",
+      "sport": "basketball",
+      "rawId": 1976182,
+      "utcKickoff": "2026-12-09T00:00:00.000Z",
+      "competition": "NBA",
+      "home": "Atlanta Hawks",
+      "away": "Boston Celtics",
+      "allNotify": false,
+      "lineup": null,
+      "lineupsAvailable": false
+    },
+    {
+      "id": "basketball-1976183",
+      "sport": "basketball",
+      "rawId": 1976183,
+      "utcKickoff": "2026-12-09T02:30:00.000Z",
+      "competition": "NBA",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs",
+      "allNotify": false,
       "lineup": null,
       "lineupsAvailable": false
     },
