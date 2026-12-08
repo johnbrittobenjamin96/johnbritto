@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:52:17.586Z",
+  "generatedAt": "2026-12-08T14:05:08.999Z",
   "matches": [
     {
       "id": "basketball-1913916",
@@ -202,6 +202,18 @@
       "home": "Real Betis",
       "away": "Como",
       "allNotify": true,
+      "lineup": null,
+      "lineupsAvailable": false
+    },
+    {
+      "id": "football-1336419694",
+      "sport": "football",
+      "rawId": 1336419694,
+      "utcKickoff": "2026-12-09T19:00:00.000Z",
+      "competition": "La Liga",
+      "home": "Rayo Vallecano",
+      "away": "Athletic Club",
+      "allNotify": false,
       "lineup": null,
       "lineupsAvailable": false
     },
@@ -477,6 +489,18 @@
       "competition": "Ligue 1",
       "home": "Auxerre",
       "away": "Toulouse",
+      "allNotify": false,
+      "lineup": null,
+      "lineupsAvailable": false
+    },
+    {
+      "id": "football-1336484370",
+      "sport": "football",
+      "rawId": 1336484370,
+      "utcKickoff": "2026-12-11T20:00:00.000Z",
+      "competition": "La Liga",
+      "home": "Elche",
+      "away": "Sevilla FC",
       "allNotify": false,
       "lineup": null,
       "lineupsAvailable": false
