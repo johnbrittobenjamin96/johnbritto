@@ -9,8 +9,43 @@
       "home": "Manchester City",
       "away": "Chelsea",
       "allNotify": false,
-      "lineup": null,
-      "lineupsAvailable": false
+      "lineup": {
+        "home": {
+          "name": "Manchester City",
+          "formation": "4-2-3-1",
+          "players": [
+            "G. Donnarumma",
+            "J. Gvardiol",
+            "M. Guéhi",
+            "Rúben Dias",
+            "A. Khusanov",
+            "A. Bouaddi",
+            "E. Anderson",
+            "J. Doku",
+            "E. Fernández",
+            "A. Semenyo",
+            "E. Haaland"
+          ]
+        },
+        "away": {
+          "name": "Chelsea",
+          "formation": "4-2-3-1",
+          "players": [
+            "E. Martínez",
+            "Pep Chavarría",
+            "L. Colwill",
+            "Joshua Kofi Acheampong",
+            "M. Palestra",
+            "R. Lavia",
+            "M. Caicedo",
+            "Pedro Neto",
+            "M. Rogers",
+            "C. Palmer",
+            "E. Emegha"
+          ]
+        }
+      },
+      "lineupsAvailable": true
     },
     {
       "id": "football-1325445198",
@@ -141,8 +176,43 @@
       "home": "Malaga",
       "away": "Barcelona",
       "allNotify": false,
-      "lineup": null,
-      "lineupsAvailable": false
+      "lineup": {
+        "home": {
+          "name": "Malaga",
+          "formation": "4-4-2",
+          "players": [
+            "Alfonso Herrero",
+            "O. Gonzalez",
+            "Juan Berrocal",
+            "Ángel Recio",
+            "Puga",
+            "Dani Lorenzo",
+            "Pablo Martínez",
+            "Rafa Rodríguez",
+            "Juan Cruz",
+            "Chupe",
+            "Adrián Niño Heredia"
+          ]
+        },
+        "away": {
+          "name": "Barcelona",
+          "formation": "4-3-3",
+          "players": [
+            "Joan García",
+            "Gerard Martín",
+            "Eric García",
+            "Pau Cubarsí Paredes",
+            "J. Koundé",
+            "Dani Olmo",
+            "Rodri",
+            "Fermín",
+            "A. Gordon",
+            "Raphinha",
+            "K. Adeyemi"
+          ]
+        }
+      },
+      "lineupsAvailable": true
     },
     {
       "id": "football-1336489476",
