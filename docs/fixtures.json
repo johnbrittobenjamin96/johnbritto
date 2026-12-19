@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:47:57.770Z",
+  "generatedAt": "2026-12-19T19:38:04.763Z",
   "matches": [
     {
       "id": "basketball-1790926",
@@ -334,8 +334,43 @@
       "home": "AS Roma",
       "away": "Juventus",
       "allNotify": false,
-      "lineup": null,
-      "lineupsAvailable": false
+      "lineup": {
+        "home": {
+          "name": "AS Roma",
+          "formation": "3-4-2-1",
+          "players": [
+            "M. Svilar",
+            "Hermoso",
+            "E. Ndicka",
+            "L. Balerdi",
+            "D. Rensch",
+            "B. Cristante",
+            "M. de Roon",
+            "E. Lulli",
+            "M. Soulé",
+            "P. Dybala",
+            "D. Malen"
+          ]
+        },
+        "away": {
+          "name": "Juventus",
+          "formation": "3-4-2-1",
+          "players": [
+            "G. Vicario",
+            "J. Lucumí",
+            "Bremer",
+            "P. Kalulu",
+            "A. Cambiaso",
+            "T. Koopmeiners",
+            "W. McKennie",
+            "Z. Çelik",
+            "R. Kolo Muani",
+            "N. González",
+            "N. Woltemade"
+          ]
+        }
+      },
+      "lineupsAvailable": true
     },
     {
       "id": "football-1336492029",
@@ -346,8 +381,43 @@
       "home": "Barcelona",
       "away": "Real Sociedad",
       "allNotify": false,
-      "lineup": null,
-      "lineupsAvailable": false
+      "lineup": {
+        "home": {
+          "name": "Barcelona",
+          "formation": "4-3-3",
+          "players": [
+            "Joan García",
+            "Gerard Martín",
+            "Eric García",
+            "Pau Cubarsí Paredes",
+            "J. Koundé",
+            "Dani Olmo",
+            "Rodri",
+            "Fermín",
+            "A. Gordon",
+            "Raphinha",
+            "K. Adeyemi"
+          ]
+        },
+        "away": {
+          "name": "Real Sociedad",
+          "formation": "4-2-3-1",
+          "players": [
+            "Álex Remiro",
+            "Sergio Gómez",
+            "M. Sarr",
+            "Jon Martín",
+            "Héctor Fort",
+            "Beñat Turrientes",
+            "Jon Gorrotxategi",
+            "Gonçalo Guedes",
+            "L. Sučić",
+            "T. Kubo",
+            "Mikel Oyarzabal"
+          ]
+        }
+      },
+      "lineupsAvailable": true
     },
     {
       "id": "basketball-1806108",
