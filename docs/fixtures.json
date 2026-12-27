@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:28:50.585Z",
+  "generatedAt": "2026-12-27T16:33:09.334Z",
   "matches": [
     {
       "id": "basketball-1881260",
@@ -70,8 +70,43 @@
       "home": "Manchester United",
       "away": "Nottingham Forest",
       "allNotify": false,
-      "lineup": null,
-      "lineupsAvailable": false
+      "lineup": {
+        "home": {
+          "name": "Manchester United",
+          "formation": "4-2-3-1",
+          "players": [
+            "S. Lammens",
+            "P. Dorgu",
+            "L. Shaw",
+            "H. Maguire",
+            "N. Mazraoui",
+            "Y. Tielemans",
+            "K. Mainoo",
+            "M. Mount",
+            "Bruno Fernandes",
+            "B. Mbeumo",
+            "M. Rashford"
+          ]
+        },
+        "away": {
+          "name": "Nottingham Forest",
+          "formation": "3-4-2-1",
+          "players": [
+            "M. Sels",
+            "O. Diomande",
+            "Murillo",
+            "Jair",
+            "L. Netz",
+            "X. Schlager",
+            "I. Sangaré",
+            "D. Muñoz",
+            "M. Gibbs-White",
+            "D. Ndoye",
+            "L. Delap"
+          ]
+        }
+      },
+      "lineupsAvailable": true
     },
     {
       "id": "football-1325457963",
